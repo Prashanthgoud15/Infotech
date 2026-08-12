@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(to top left, #3ed8ff, #a8f5ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.outer-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.inner-box {
+    width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup-header h1 {
+    font-size: 2.5rem;
+    color: #212121;
+    text-align: center;
+}
+
+.signup-header p {
+    font-size: 0.9rem;
+    color: #555;
+    text-align: center;
+}
+
+.signup-body {
+    margin: 20px 0;
+}
+
+.signup-body p {
+    margin: 15px 0;
+}
+
+.signup-body p label {
+    display: block;
+    font-weight: 700;
+    color: #212121;
+}
+
+.signup-body p input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-top: 8px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(5px);
+    color: #333;
+}
+
+.signup-body p input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.signup-body p input[type="submit"] {
+    background-color: #3498db;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.signup-body p input[type="submit"]:hover {
+    background-color: #2179c9;
+}
+
+.signup-footer p {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.signup-footer p a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.signup-footer p a:hover {
+    text-decoration: underline;
+}
+ 
